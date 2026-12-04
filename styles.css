@@ -1,0 +1,89 @@
+:root{--verde:#1e8e3e;--verde-bg:#d9f2e0;--rojo:#c62828;--rojo-bg:#fbdcdc;--comex:#e30613;--sw:#0b4ea2;--borde:#d0d5dd;--fondo:#f5f7fa}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;background:var(--fondo);color:#1d2939;line-height:1.5}
+header{background:#1d2939;color:#fff;text-align:center;padding:24px 16px}
+header h1{margin:0 0 6px;font-size:1.6rem}
+main{max-width:960px;margin:auto;padding:16px}
+section{margin-bottom:28px}
+h2{border-bottom:3px solid #1d2939;padding-bottom:6px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.logo-box,.bucket{position:relative;border:2px dashed var(--borde);border-radius:12px;background:#fff;display:flex;align-items:center;justify-content:center;text-align:center;color:#667085;overflow:hidden}
+.logo-box{height:110px}
+.bucket{height:240px}
+.logo-box label,.bucket label{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:8px}
+.logo-box input,.bucket input{display:none}
+.logo-box img,.bucket img{max-width:100%;max-height:100%;object-fit:contain}
+#logo-comex,#bucket-comex{border-color:var(--comex)}
+#logo-sw,#bucket-sw{border-color:var(--sw)}
+.aviso{background:#fff8e1;border:1px solid #f5c542;border-radius:12px;padding:16px}
+.aviso h2{border:0;margin-top:0}
+.tech{background:#fff;border-radius:10px;padding:12px 16px;border-top:5px solid}
+.tech.comex{border-color:var(--comex)}.tech.sw{border-color:var(--sw)}
+.tech h3{margin:0 0 6px}
+.nota{font-style:italic;margin-bottom:0}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:#fff}
+th,td{border:1px solid var(--borde);padding:10px 12px}
+th{color:#fff;text-align:center}
+th:nth-child(1){background:#1d2939;text-align:left}
+th:nth-child(2){background:var(--comex)}
+th:nth-child(3){background:var(--sw)}
+td.num{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+td.win{background:var(--verde-bg);color:var(--verde)}
+td.lose{background:var(--rojo-bg);color:var(--rojo)}
+tr.total td{font-size:1.05rem;border-top:3px solid #1d2939}
+.chip{display:inline-block;padding:3px 10px;border-radius:999px;font-size:.85rem;font-weight:600}
+.chip.win{background:var(--verde-bg);color:var(--verde)}.chip.lose{background:var(--rojo-bg);color:var(--rojo)}
+.total-card{background:#fff;border-radius:12px;padding:16px;text-align:center;border:3px solid var(--borde)}
+.total-card.win{border-color:var(--verde);background:var(--verde-bg)}
+.total-card.lose{border-color:var(--rojo);background:var(--rojo-bg)}
+.total-card h3{margin:0}
+.total-card .linea{font-size:1.5rem;font-weight:800;margin:4px 0}
+.total-card small{display:block;opacity:.8}
+.ahorro{margin-top:16px;background:var(--verde);color:#fff;border-radius:12px;padding:16px;text-align:center;font-size:1.1rem}
+.ahorro strong{font-size:1.4rem}
+.conclusion{background:#fff;border-left:6px solid var(--verde);padding:16px;border-radius:8px}
+footer{text-align:center;color:#667085;padding:16px;font-size:.85rem}
+.mensaje{margin-top:12px;padding:12px 16px;background:var(--verde-bg);color:var(--verde);border-left:6px solid var(--verde);border-radius:8px;font-weight:700}
+
+/* ===== Responsivo celulares ===== */
+img{max-width:100%}
+@media(max-width:768px){
+  main{padding:12px}
+  header h1{font-size:1.3rem}
+  h2{font-size:1.15rem}
+}
+@media(max-width:640px){
+  body{font-size:15px}
+  header{padding:16px 12px}
+  header h1{font-size:1.15rem}
+  section{margin-bottom:20px}
+  .grid2{gap:10px}
+  .logo-box{height:80px;font-size:.85rem}
+  .bucket{height:150px;font-size:.85rem}
+  /* Primario y acabado en columna para leerse completos */
+  .aviso{padding:12px}
+  .aviso .grid2{grid-template-columns:1fr}
+  .tech{padding:10px 12px}
+  .tech h3{font-size:1rem}
+  /* Tabla compacta sin scroll horizontal */
+  .scroll{overflow-x:visible}
+  th,td{padding:7px 5px;font-size:.78rem}
+  th{font-size:.72rem}
+  td.num{white-space:nowrap}
+  tr.total td{font-size:.82rem}
+  .leyenda .chip{display:block;margin-bottom:6px;text-align:center}
+  .mensaje{font-size:.9rem;padding:10px 12px}
+  /* Totales lado a lado: Comex izquierda, SW derecha */
+  .total-card{padding:10px 6px;border-width:2px}
+  .total-card h3{font-size:.8rem}
+  .total-card .linea{font-size:1rem}
+  .total-card small{font-size:.7rem}
+  .ahorro{font-size:.95rem;padding:12px}
+  .ahorro strong{font-size:1.05rem}
+  .conclusion{padding:12px;font-size:.92rem}
+}
+@media(max-width:360px){
+  th,td{font-size:.7rem;padding:6px 3px}
+  .total-card .linea{font-size:.9rem}
+}
