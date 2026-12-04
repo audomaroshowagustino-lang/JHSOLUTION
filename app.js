@@ -2,10 +2,10 @@
 // Escribe aquí el nombre exacto del archivo (con su extensión) tal como lo tienes en tu PC.
 // Las imágenes deben estar dentro de la carpeta "imagenes" de tu repositorio.
 const IMAGENES = {
-  "logo-comex":   "logo-comex.png",    // Logo COMEX
-  "logo-sw":      "logo-sw.png",       // Logo SW
-  "bucket-comex": "cubeta-rp6.jpg",    // Cubeta Rp-6
-  "bucket-sw":    "cubeta-promax.jpg"  // Cubeta ProMax
+  "logo-comex":   "LOGOPGCOMEX.png",    // Logo COMEX
+  "logo-sw":      "LOGOSHERWINWILLIAMS.PNG",       // Logo SW
+  "bucket-comex": "LOGO-RP6.jpg",    // Cubeta Rp-6
+  "bucket-sw":    "LOGO-PROMAX.jpg"  // Cubeta ProMax
 };
 const CARPETA_IMAGENES = "imagenes/";
 
