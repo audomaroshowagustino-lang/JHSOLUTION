@@ -93,4 +93,4 @@ function mostrarImagen(id, src) {
   img.onerror = () => {}; // Si no existe el archivo, se queda el espacio para anexar
   img.src = src;
 }
-Object.entries(IMAGENES).forEach(([id, nombre]) => mostrarImagen(id, CARPETA_IMAGENES + nombre));
+Object.entries(IMAGENES).forEach(([id, nombre]) => mostrarImagen(id , nombre));
