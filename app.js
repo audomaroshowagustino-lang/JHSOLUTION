@@ -3,7 +3,7 @@
 // Las imágenes deben estar dentro de la carpeta "imagenes" de tu repositorio.
 const IMAGENES = {
   "logo-comex":   "LOGOPGCOMEX.png",    // Logo COMEX
-  "logo-sw":      "LOGOSHERWINWILLIAMS.PNG",       // Logo SW
+  "logo-sw":      "LOGOSHERWINWILLIAMS.png",       // Logo SW
   "bucket-comex": "LOGO-RP6.jpg",    // Cubeta Rp-6
   "bucket-sw":    "LOGO-PROMAX.jpg"  // Cubeta ProMax
 };
